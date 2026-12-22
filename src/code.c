@@ -1,6 +1,7 @@
 #include <stdio.h>
 
-int main(void){
+int main(void)
+{
     int withdrawal_amount, withdrawal_fee;
     int tax, total_charges,total_deduction;
 
