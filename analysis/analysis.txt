@@ -1,0 +1,82 @@
+Case 7 Version A: Input-Process-Output Table and Rules
+Group D-G02
+ Mobile Money Charges. A customer wants to withdraw cash, and our program tells them exactly what it will cost: the fee for their amount band, the tax on that fee, and the total that leaves their account.
+
+1. Input-Process-Output table
+
+INPUT:
+Withdrawal amount
+int, whole UGX
+Prompt: "Withdrawal amount (UGX, 500 to 2000000): "
+
+PROCESS:
+1. Make sure a whole number was actually typed.
+2. Make sure it is between 500 and 2,000,000. If not, say what is wrong and stop.
+3. Work out which band the amount falls in and pick the fee.
+4. tax = fee x 10 / 100 (10% of the fee)
+5. total charges = fee + tax
+6. total taken = amount + fee + tax
+
+OUTPUT:
+A good amount: a slip with the withdrawal amount, fee, tax, total charges and total taken from the account.
+Our extras: receipt number, date and time, and the fee band.
+A bad amount: one message that names the wrong input, and no slip at all
+
+2. Constants (rates and limits)
+MIN_AMOUNT = 500
+MAX_AMOUNT = 2,000,000
+BAND_1_LIMIT / FEE_1 = 5,000 / 500
+BAND_2_LIMIT / FEE_2 = 30,000 / 900
+BAND_3_LIMIT / FEE_3 = 100,000 / 1,800
+BAND_4_LIMIT / FEE_4 = 500,000 / 4,500
+FEE_5 (above BAND_4_LIMIT) = 10,000
+TAX_PERCENT = 10
+
+3. List of rules
+Input rules
+•	R1. The program asks for one thing only: the withdrawal amount.
+•	R2. The amount must be a whole number. If it cannot be read as a number (letters, for example), it is impossible input.
+•	R3. The amount must be from 500 to 2,000,000, and both 500 and 2,000,000 are allowed. Anything outside that is impossible input.
+•	R4. For impossible input, print a message that names the wrong input and end the program. No slip, no fee and no total.
+Fee rules (each band includes both ends)
+•	R5. 500 to 5,000: fee 500.
+•	R6. 5,001 to 30,000: fee 900.
+•	R7. 30,001 to 100,000: fee 1,800.
+•	R8. 100,001 to 500,000: fee 4,500.
+•	R9. 500,001 to 2,000,000: fee 10,000.
+•	R10. Check the bands from the lowest upward, comparing each upper limit with <=. Using < by mistake would push 5,000 into band 2.
+Calculation rules
+•	R11. Tax = fee x 10 / 100. The tax is on the fee only, not on the amount withdrawn.
+•	R12. Total charges = fee + tax.
+•	R13. Total taken from account = amount + fee + tax.
+•	R14. All money is whole UGX stored in int. Nothing needs rounding, because every fee is a multiple of 10.
+Output rules
+•	R15. The slip shows every expected value exactly, with labels and amounts lined up so it is easy to read.
+•	R16. The extra lines (receipt number, date and time, fee band) are allowed, but they must not change any of the required figures.
+
+4.Decision table (fee by band)
+R5: 500 to 5,000 - Fee 500, Tax 50, Total charges 550
+R6: 5,001 to 30,000 - Fee 900, Tax 90, Total charges 990
+R7: 30,001 to 100,000 - Fee 1,800, Tax 180, Total charges 1,980
+R8: 100,001 to 500,000 - Fee 4,500, Tax 450, Total charges 4,950
+R9: 500,001 to 2,000,000 - Fee 10,000, Tax 1,000, Total charges 11,000
+
+5. Boundary values to test
+499 - Band none, Fee reject - One below the smallest allowed amount
+500 - Band 1, Fee 500 - Smallest allowed amount
+5,000 - Band 1, Fee 500 - Top of band 1; must stay at 500, not jump to 900
+5,001 - Band 2, Fee 900 - First value of band 2
+30,000 - Band 2, Fee 900 - Top of band 2
+30,001 - Band 3, Fee 1,800 - First value of band 3
+100,000 - Band 3, Fee 1,800 - Top of band 3
+100,001 - Band 4, Fee 4,500 - First value of band 4
+500,000 - Band 4, Fee 4,500 - Top of band 4
+500,001 - Band 5, Fee 10,000 - First value of band 5
+2,000,000 - Band 5, Fee 10,000 - Largest allowed amount
+2,000,001 - Band none, Fee reject - One above the largest allowed amount
+
+6. Worked examples
+Amount 500 - Fee 500, Tax 50, Total charges 550, Total taken 1,050
+Amount 5,001 - Fee 900, Tax 90, Total charges 990, Total taken 5,991
+Amount 100,001 - Fee 4,500, Tax 450, Total charges 4,950, Total taken 104,951
+Amount 2,000,000 - Fee 10,000, Tax 1,000, Total charges 11,000, Total taken 2,011,000
