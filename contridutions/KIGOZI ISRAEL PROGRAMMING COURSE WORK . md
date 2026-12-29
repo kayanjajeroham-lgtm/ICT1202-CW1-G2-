@@ -40,7 +40,7 @@ official test-data rows.
 Evidence: Screenshot of the program run using UGX 700
 ICT 1202/1203 Coursework One – Tester and Documenter Page 2
 SCREENSHOT EVINDENCE
-![compulsory test evindence](
+![Compulsory test evidence](../TESTS/Untitled.png)
 Figure 1. Supplied program output for a withdrawal of UGX 700. The program completed with return code 0.
 4. Expected results for the official test rows
 The table below records the expected results from the Case 7, Version A test-data sheet. These rows are marked as
