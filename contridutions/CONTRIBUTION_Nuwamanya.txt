@@ -1,0 +1,8 @@
+Name:           Nuwamanya Emmanuel
+Reg. number:    VU-BIT-2607-4723-DAY
+Role:           Problem analyst
+What I produced:
+    - The Input-Process-Output table for Case 7 Version A (analysis/analysis.txt)
+    - The list of rules for Mobile Money Charges, including withdrawal amount validation (500 to 2,000,000 UGX), fee bands, tax calculation (10% of fee), and total charges
+My main commits (short commit IDs):
+  a12f93b  Add analysis for mobile money charges and fix file name
