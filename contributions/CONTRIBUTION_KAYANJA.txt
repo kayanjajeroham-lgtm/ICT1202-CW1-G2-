@@ -1,0 +1,13 @@
+Name:          Kayanja Jeroham 
+Reg. number:   VU-DIT-2607-3759-DAY
+Role:          GROUP LEADER
+What I produced:
+ - I CREATED THE RESPOSITORY AND INIVITED MY GROUP MEMBERS.
+ My main commits (short commit IDs):
+    780fbc3 commit 
+ 470ac92  1 file changed
+
+c2e43d4 RENAMED FILE
+
+
+   
