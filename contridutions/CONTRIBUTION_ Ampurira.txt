@@ -1,0 +1,7 @@
+Name: Ampurira Nickson
+Reg No: VU-BIT-2607-2022-DAY
+Role: Flowchart designer
+Part Done: Flowchart
+File: Analysis
+Details: Designed the system flowchart in the analysis folder. Showed the start, input, processing, decision and output steps for how the program runs from beginning to the end. Also added my testing screenshot.
+Commits ID: 4a55a42
