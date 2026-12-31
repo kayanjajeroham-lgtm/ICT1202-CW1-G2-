@@ -1,0 +1,7 @@
+Name: Nakiranda Shakirah
+Reg Number: VU-BBC-2607-2102-DAY
+Role: Coder
+What I produced:
+The code for the c program
+My main commmits( short commit IDs):
+81776e0 adding code.c

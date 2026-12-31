@@ -1,0 +1,8 @@
+Name:          Otema Jeffar
+Reg. number:   VU-BSF-2607-0414-DAY
+Role:          Coder
+What I produced:
+ - The code for the c program.
+ My main commits (short commit IDs):
+   d0054e6  Created UGX withdrawal charges program
+   69d8d39  renamed the program file
