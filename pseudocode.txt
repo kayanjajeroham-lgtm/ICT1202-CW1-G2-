@@ -1,0 +1,50 @@
+ALGORITHM: MOBILE MONEY WITHDRAWAL CHARGES
+
+START
+
+    DECLARE withdrawalAmount, withdrawalFee
+    DECLARE tax, totalCharges, totalDeduction AS NUMBER
+
+    OUTPUT "Enter withdrawal amount in UGX:"
+    INPUT withdrawalAmount
+
+    IF withdrawalAmount < 500 OR withdrawalAmount > 2000000 THEN
+
+        OUTPUT "Invalid withdrawal amount."
+
+    ELSE
+
+        IF withdrawalAmount <= 5000 THEN
+            SET withdrawalFee = 500
+
+        ELSE IF withdrawalAmount <= 30000 THEN
+            SET withdrawalFee = 900
+
+        ELSE IF withdrawalAmount <= 100000 THEN
+            SET withdrawalFee = 1800
+
+        ELSE IF withdrawalAmount <= 500000 THEN
+            SET withdrawalFee = 4500
+
+        ELSE
+            SET withdrawalFee = 10000
+
+        ENDIF
+
+        SET tax = withdrawalFee * 0.10
+
+        SET totalCharges = withdrawalFee + tax
+
+        SET totalDeduction = withdrawalAmount + totalCharges
+
+        OUTPUT "Withdrawal Amount: ", withdrawalAmount
+        OUTPUT "Withdrawal Fee: ", withdrawalFee
+        OUTPUT "Tax: ", tax
+        OUTPUT "Total Charges: ", totalCharges
+        OUTPUT "Total Amount Deducted: ", totalDeduction
+
+    ENDIF
+
+STOP
+
+END ALGORITHM
