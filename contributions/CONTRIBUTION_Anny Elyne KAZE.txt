@@ -5,6 +5,6 @@ What I produced:
 * Tested the group's C program using different withdrawal amounts;
 * Carried out my personal test, Row 4, based on the last digit of my registration number;
 * Prepared a testing report with screenshots showing valid and invalid test results.
-My main commits (short commit IDs): 92e5ae8
+My main commits (short commit IDs): 1621ed0
 
 
