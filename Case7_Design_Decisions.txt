@@ -1,0 +1,39 @@
+DESIGN DECISIONS: MOBILE MONEY CHARGES
+
+Case Number:  7 (Version A)
+Client:       A mobile money agent
+Group Number: Day Cohort, Group 2
+
+
+INTRODUCTION
+This document explains the design decisions for a C program that works out
+mobile money withdrawal charges. The program asks for a withdrawal amount,
+finds the fee from a band table, adds a 10% tax on the fee, and shows the
+total charges and the total taken from the account.
+
+
+DECISION 1: Store every rate and limit as a named constant using #define.
+Reason: Names are easier to understand than bare numbers, and a changed rate
+is edited in one place only.
+
+DECISION 2: Use whole numbers (long) for all money.
+Reason: Every fee gives an exact whole-shilling tax, so this avoids
+floating-point rounding errors.
+
+DECISION 3: Validate the input before doing any calculation.
+Reason: An amount that is not a whole number from 500 to 2,000,000 must be
+rejected without printing a slip or total.
+
+DECISION 4: Find the fee with an if / else if chain using upper limits.
+Reason: The fees depend on ranges, and checking them in order leaves no gaps
+or overlaps.
+
+DECISION 5: Put the fee lookup in its own function, get_fee.
+Reason: It keeps main short and lets the band logic be tested on its own.
+
+
+CONCLUSION
+These decisions make the program accurate, easy to read and easy to change.
+Named constants and a separate function keep the code organised, while input
+validation stops wrong amounts from producing a slip. The program can be
+checked against test rows 0 to 9 in the case sheet.
