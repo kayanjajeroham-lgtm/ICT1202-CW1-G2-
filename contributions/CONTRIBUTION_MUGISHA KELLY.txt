@@ -1,0 +1,8 @@
+Name: Mugisha Kelly
+Reg:  VU-BCS-2607-5302-DAY
+Role; Design decision
+what l produced;
+ -I made decisions on how the code should be organized 
+ -Dertermined what information the program should store 
+My main commits (short commit Ids):55c7f93
+
