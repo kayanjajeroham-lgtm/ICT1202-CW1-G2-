@@ -1,6 +1,6 @@
-Repository:  https://github.com/kayanjajeroham-lgtm/ICT1202-CW1-G2-.git
-Final tag:
-Commit ID:  
+﻿Repository:  https://github.com/kayanjajeroham-lgtm/ICT1202-CW1-G2-.git
+Final tag:ICT1202-CW1-G2-
+Commit ID: e318a0111b19c40601ff7246e9bd7fcc3aa70847  
 Group number: GROUP 2
 Case and Version: Case 8, Version B: Mobile Money Charges.
 
