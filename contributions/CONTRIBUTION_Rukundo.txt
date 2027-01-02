@@ -1,3 +1,7 @@
 Name: Rukundo Olivia
-
-Contribution: I completed the flowchart by editing it in draw.io.
+Reg number: VU-BIT-2607-0988-DAY
+Role: Flowchart Designer.
+What I produced:
+ -I completed the flowchart by editing it in draw.io.
+My main commits (Short commit IDs):
+f968750
